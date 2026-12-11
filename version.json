@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "changelog": "应用显示名改为琉璃。下载仍保存到系统「下载」文件夹，可选分类在 Download/琉璃/ 下，下载中和完成后都有系统通知。检查更新会读取公开清单。",
-  "notes": "应用显示名改为琉璃。下载仍保存到系统「下载」文件夹，可选分类在 Download/琉璃/ 下，下载中和完成后都有系统通知。检查更新会读取公开清单。",
-  "apkUrl": "https://github.com/KhonWhite/lilan-update/releases/download/v1.0.7/liuli-1.0.7-release.apk",
-  "sha256": "58b1256158f887d0db0d8865217ef0c79937338c07832aaf2959b53ef831a0d5"
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "changelog": "网页里的下拉框（HTML select）可以打开系统选择器了。同一站点的链接仍在当前页面打开。下载仍保存到系统「下载」文件夹，可选分类在 Download/琉璃/ 下。检查更新会跟随最多 6 次 https 跳转，并核对 sha256 和签名。",
+  "notes": "网页里的下拉框（HTML select）可以打开系统选择器了。同一站点的链接仍在当前页面打开。下载仍保存到系统「下载」文件夹，可选分类在 Download/琉璃/ 下。检查更新会跟随最多 6 次 https 跳转，并核对 sha256 和签名。",
+  "apkUrl": "https://github.com/KhonWhite/lilan-update/releases/download/v1.0.9/liuli-1.0.9-release.apk",
+  "sha256": "57a465ea00f2bb4e6d9942b3b05a926da194d1d064b776370cdcf3895f6d9f9a"
 }
